@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+rendered_doc/
+relatorio_inconsistencias.csv
+relatorio_resumo.txt
+Case_Tecnico_Cadastro_Substancias_Quimicas_SAP_v5.docx
+extracted_attachments/
+attachments_*.json
+doc_*_extract.*
+
+.streamlit/secrets.toml
